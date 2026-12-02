@@ -1,0 +1,12 @@
+[
+  {"teksts": "Cik ir 2+2?", "varianti": ["3","4","5"], "pareizais": 1},
+  {"teksts": "Cik ir 2+3?", "varianti": ["3","4","5"], "pareizais": 2},
+  {"teksts": "Cik ir 1+2?", "varianti": ["3","4","5"], "pareizais": 0},
+  {"teksts": "Cik ir 2*2?", "varianti": ["3","4","5"], "pareizais": 1},
+  {"teksts": "Cik ir 2-2?", "varianti": ["-2","0","4"], "pareizais": 1},
+  {"teksts": "Cik ir 4+2?", "varianti": ["3","6","5"], "pareizais": 1},
+  {"teksts": "Cik ir 2*8?", "varianti": ["13","14","16"], "pareizais": 2},
+  {"teksts": "Cik ir 10+9?", "varianti": ["13","21","19"], "pareizais": 2},
+  {"teksts": "Cik ir 6+7", "varianti": ["3","13","5"], "pareizais": 1},
+  {"teksts": "Cik ir 2-1?", "varianti": ["1","3","5"], "pareizais": 0}
+]
